@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
         LinearLayout left=new LinearLayout(this); left.setOrientation(LinearLayout.VERTICAL); left.setPadding(16,14,16,14); left.setBackgroundColor(panel);
         body.addView(left,new LinearLayout.LayoutParams(290,-1));
         TextView heading=text("채널",20,Color.WHITE); heading.setTypeface(null,1); left.addView(heading);
-        list=new LinearLayout(this); list.setOrientation(LinearLayout.VERTICAL); left.addView(list);
+        list=new LinearLayout(this); list.setOrientation(LinearLayout.VERTICAL);
         ScrollView scroll=new ScrollView(this); scroll.addView(list); left.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
         Button add=new Button(this); add.setText("＋  재생목록 추가"); add.setOnClickListener(v->addPlaylist()); left.addView(add);
         LinearLayout right=new LinearLayout(this); right.setOrientation(LinearLayout.VERTICAL); right.setPadding(22,18,22,18); right.setBackgroundColor(Color.rgb(23,22,34));
